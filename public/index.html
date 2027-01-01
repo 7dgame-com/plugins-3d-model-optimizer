@@ -1627,7 +1627,7 @@
 
     const query = new URLSearchParams(window.location.search);
     const DEFAULT_LANG = 'zh-CN';
-    const DEFAULT_THEME = query.get('theme') || 'modern-blue';
+    const DEFAULT_THEME = 'modern-blue';
     const DARK_THEMES = ['deep-space', 'cyber-tech'];
     const pendingHostRequests = new Map();
     const HOST_REQUEST_TIMEOUT_MS = 120000;
@@ -1803,7 +1803,7 @@
           'cyber-tech': '赛博科技',
           'edu-friendly': '暖阳橙韵',
           'neo-brutalism': '新粗犷主义',
-          'minimal-pure': '极简纯净',
+          standard: '标准',
         },
         language: {
           'zh-CN': '简体中文',
@@ -1965,7 +1965,7 @@
           'cyber-tech': '賽博科技',
           'edu-friendly': '暖陽橙韻',
           'neo-brutalism': '新粗獷主義',
-          'minimal-pure': '極簡純淨',
+          standard: '標準',
         },
         language: {
           'zh-CN': '簡體中文',
@@ -2127,7 +2127,7 @@
           'cyber-tech': 'Cyber Tech',
           'edu-friendly': 'Warm Orange',
           'neo-brutalism': 'Neo Brutalism',
-          'minimal-pure': 'Minimal Pure',
+          standard: 'Standard',
         },
         language: {
           'zh-CN': '简体中文',
@@ -2160,7 +2160,7 @@
         loading: { optimizing: 'モデルを最適化中', optimizingHint: 'バックグラウンドでモデルを処理しています。しばらくお待ちください。', runningStep: '実行中: {step}' },
         messages: { unsupportedFormat: 'GLB 形式のみ対応しています。', fileTooLarge: 'ファイルサイズが 100MB を超えています。', analyzeFailed: '解析に失敗しました: {message}', analyzeRequestFailed: '解析リクエストに失敗しました: {message}', optimizeFailed: '最適化に失敗しました: {message}', requestFailed: 'リクエストに失敗しました: {message}', needOptimizeFirst: '先に最適化を完了してください。', openFromPlatform: 'プラットフォームの左メニューからこのプラグインを開いて再試行してください。', uploadSuccess: '最適化モデルを素材ライブラリにアップロードしました。', uploadFailed: '素材ライブラリへのアップロードに失敗しました: {message}', hostTimeout: 'プラットフォーム処理がタイムアウトしました。', authKeyRequired: 'このサービスには API Key が必要です。' },
         steps: { 'repair-input': '入力修復', clean: 'リソース整理', merge: 'メッシュ結合', simplify: 'メッシュ簡略化', quantize: '頂点量子化', draco: 'Draco 圧縮', texture: 'テクスチャ圧縮', 'repair-output': '出力修復' },
-        theme: { 'modern-blue': '日中モード', 'deep-space': '夜間モード', 'cyber-tech': 'サイバーテック', 'edu-friendly': 'ウォームオレンジ', 'neo-brutalism': 'ネオブルータリズム', 'minimal-pure': 'ミニマル' },
+        theme: { 'modern-blue': '日中モード', 'deep-space': '夜間モード', 'cyber-tech': 'サイバーテック', 'edu-friendly': 'ウォームオレンジ', 'neo-brutalism': 'ネオブルータリズム', standard: '標準' },
         language: { 'zh-CN': '简体中文', 'zh-TW': '繁體中文', 'en-US': 'English', 'ja-JP': '日本語', 'th-TH': 'ไทย' },
       },
       'th-TH': {
@@ -2186,7 +2186,7 @@
         loading: { optimizing: 'กำลังปรับแต่งโมเดล', optimizingHint: 'ระบบกำลังประมวลผลโมเดลอยู่เบื้องหลัง กรุณารอสักครู่', runningStep: 'กำลังทำงาน: {step}' },
         messages: { unsupportedFormat: 'รองรับเฉพาะไฟล์ GLB', fileTooLarge: 'ไฟล์มีขนาดเกิน 100MB', analyzeFailed: 'วิเคราะห์ไม่สำเร็จ: {message}', analyzeRequestFailed: 'คำขอวิเคราะห์ล้มเหลว: {message}', optimizeFailed: 'การปรับแต่งล้มเหลว: {message}', requestFailed: 'คำขอล้มเหลว: {message}', needOptimizeFirst: 'กรุณาปรับแต่งโมเดลให้เสร็จก่อน', openFromPlatform: 'กรุณาเปิดปลั๊กอินนี้จากเมนูด้านซ้ายของแพลตฟอร์มแล้วลองใหม่', uploadSuccess: 'อัปโหลดโมเดลที่ปรับแต่งแล้วไปยังคลังวัสดุเรียบร้อย', uploadFailed: 'อัปโหลดคลังวัสดุล้มเหลว: {message}', hostTimeout: 'แพลตฟอร์มใช้เวลานานเกินไป กรุณาลองใหม่อีกครั้ง', authKeyRequired: 'บริการนี้ต้องใช้ API Key' },
         steps: { 'repair-input': 'ซ่อมข้อมูลขาเข้า', clean: 'ล้างทรัพยากร', merge: 'รวมเมช', simplify: 'ลดจำนวนหน้า', quantize: 'บีบอัดจุดยอด', draco: 'บีบอัด Draco', texture: 'บีบอัดเท็กซ์เจอร์', 'repair-output': 'ซ่อมข้อมูลขาออก' },
-        theme: { 'modern-blue': 'โมเดิร์นบลู', 'deep-space': 'ดีปสเปซ', 'cyber-tech': 'ไซเบอร์เทค', 'edu-friendly': 'โทนอุ่น', 'neo-brutalism': 'นีโอบรูทัล', 'minimal-pure': 'มินิมอล' },
+        theme: { 'modern-blue': 'โมเดิร์นบลู', 'deep-space': 'ดีปสเปซ', 'cyber-tech': 'ไซเบอร์เทค', 'edu-friendly': 'โทนอุ่น', 'neo-brutalism': 'นีโอบรูทัล', standard: 'มาตรฐาน' },
         language: { 'zh-CN': '简体中文', 'zh-TW': '繁體中文', 'en-US': 'English', 'ja-JP': '日本語', 'th-TH': 'ไทย' },
       },
     };
@@ -2327,32 +2327,32 @@
         info: '#2563eb',
         infoLight: 'rgba(37, 99, 235, 0.12)',
       },
-      'minimal-pure': {
+      standard: {
         dark: false,
-        primary: '#111827',
-        primaryHover: '#000000',
-        primaryLight: 'rgba(17, 24, 39, 0.10)',
-        textPrimary: '#111827',
-        textSecondary: '#6b7280',
-        textMuted: '#9ca3af',
-        bgPage: '#f5f5f5',
-        bgPageGradient: 'linear-gradient(180deg, #fafafa 0%, #f3f4f6 100%)',
-        bgCard: 'rgba(255,255,255,0.96)',
+        primary: '#202020',
+        primaryHover: '#383838',
+        primaryLight: 'rgba(0, 0, 0, 0.06)',
+        textPrimary: '#181818',
+        textSecondary: '#484848',
+        textMuted: '#686868',
+        bgPage: '#ffffff',
+        bgPageGradient: 'none',
+        bgCard: '#ffffff',
         bgCardSolid: '#ffffff',
-        bgHover: '#f9fafb',
-        bgActive: '#f3f4f6',
-        bgSecondary: '#f5f5f5',
-        bgStage: '#f3f4f6',
-        border: '#e5e7eb',
-        borderStrong: '#d1d5db',
-        success: '#16a34a',
-        successLight: 'rgba(22, 163, 74, 0.10)',
-        warning: '#d97706',
-        warningLight: 'rgba(217, 119, 6, 0.10)',
-        danger: '#dc2626',
-        dangerLight: 'rgba(220, 38, 38, 0.10)',
-        info: '#2563eb',
-        infoLight: 'rgba(37, 99, 235, 0.10)',
+        bgHover: '#f3f3f3',
+        bgActive: '#eaeaea',
+        bgSecondary: '#f8f8f8',
+        bgStage: '#f2f2f2',
+        border: '#e5e5e5',
+        borderStrong: '#b5b5b5',
+        success: '#137348',
+        successLight: '#e4f7ed',
+        warning: '#915008',
+        warningLight: '#fff3dc',
+        danger: '#bb2b34',
+        dangerLight: '#ffeeee',
+        info: '#245ea8',
+        infoLight: '#ecf4ff',
       },
     };
 
@@ -2363,9 +2363,9 @@
     let platformConfig = {};
     let uploadedResourceId = null;
     let currentLang = normalizeLang(query.get('lang') || DEFAULT_LANG);
-    let currentTheme = query.get('theme') || DEFAULT_THEME;
+    let currentTheme = normalizeTheme(query.get('theme'));
     let currentDark = DARK_THEMES.includes(currentTheme);
-    let currentThemePalette = THEME_PRESETS[currentTheme] || THEME_PRESETS['modern-blue'];
+    let currentThemePalette = THEME_PRESETS[currentTheme];
     let wireframeMode = false;
     let viewMode = 'split';
     let activePreset = null;
@@ -2496,10 +2496,15 @@
       }
     }
 
+    function normalizeTheme(name) {
+      if (name === 'minimal-pure') return 'standard';
+      return Object.hasOwn(THEME_PRESETS, name) ? name : DEFAULT_THEME;
+    }
+
     function applyTheme(themeName = currentTheme, dark = currentDark) {
-      const fallback = THEME_PRESETS['modern-blue'];
-      const preset = THEME_PRESETS[themeName] || fallback;
-      currentTheme = themeName in THEME_PRESETS ? themeName : 'modern-blue';
+      currentTheme = normalizeTheme(themeName);
+      const fallback = THEME_PRESETS[DEFAULT_THEME];
+      const preset = THEME_PRESETS[currentTheme];
       currentDark = typeof dark === 'boolean' ? dark : preset.dark;
 
       const resolved = { ...fallback, ...preset, dark: currentDark };
